@@ -1,7 +1,7 @@
 Sidebar item1
-* item 1
-* item2
+- Installation
+  - [link to repository](https://github.com)
 
 Troubleshooting
-* item1
-* item2
+* [link to repository](https://github.com)
+* [link to repository](https://github.com)
